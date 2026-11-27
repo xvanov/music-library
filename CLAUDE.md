@@ -6,6 +6,16 @@ publishing tracks. It is genre-neutral: the library holds whatever you put in
 it, and the examples below come from a real library (Balkan brass, Soviet
 marches, Cossack choirs) only because that is where the lessons were learned.
 
+## Git: local and remote are always in sync
+
+Work on `main`, in this repo and in `catalog/` (its own private repo).
+Whenever a change that belongs in git is finished, commit it and push to
+`origin main` right away — no uncommitted finished work, no unpushed commits,
+no side branches unless asked. `git pull --ff-only` before starting. Never
+commit `.env` (or its backups), `staging/`, or any song list to this public
+repo; songs go only in `catalog/`, which is committed and pushed after every
+session that changed it.
+
 ## What the pieces are
 
 | Piece | Where | Job |

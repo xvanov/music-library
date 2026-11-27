@@ -9,3 +9,5 @@ venv/
 # Your song catalog is personal: it lives in its own (private) git repo,
 # cloned into catalog/. See "Songs vs sources" in CLAUDE.md.
 catalog/
+
+.env.bak*
